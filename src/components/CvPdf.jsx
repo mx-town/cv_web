@@ -14,10 +14,8 @@ const s = {
     lineHeight: 1.4,
     color: "#111",
     background: "#fff",
-    padding: "24mm 30mm",
+    padding: "16mm 24mm",
     width: "210mm",
-    maxHeight: "297mm",
-    overflow: "hidden",
     boxSizing: "border-box",
   },
 
@@ -62,7 +60,7 @@ const s = {
     color: "#333",
     borderBottom: "0.5px solid #ccc",
     paddingBottom: "3px",
-    marginTop: "22px",
+    marginTop: "16px",
     marginBottom: "9px",
   },
 
