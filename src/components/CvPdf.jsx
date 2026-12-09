@@ -165,8 +165,8 @@ function spaceOut(text) {
 /** Custom shorter descriptions for PDF (no bullet points, no projects mention) */
 const pdfDescriptions = {
   "MELECS Holding": {
-    en: "Transitioning into hardware development starting May 2026 (PCB design, automotive standards). Knowledge of the complete SMT manufacturing process: laser traceability, screen printing, reflow soldering, SPI, AOI, THT assembly through to finished product.",
-    de: "Ab Mai 2026 Wechsel in die Hardwareentwicklung (Leiterplattendesign, Automotive-Normen). Erfahrung mit dem gesamten SMT-Prozess: Laser-Traceability, Pastendruck, Reflowlöten, SPI, AOI, THT-Bestückung bis zum Endprodukt.",
+    en: "SMD and THT soldering, with hot-air SMD rework under a microscope. AI-assisted development of internal web applications. Advanced hardware testing of electronic assemblies. Test records and reports in Microsoft 365. Previously a Test Specialist at MELECS.",
+    de: "SMD- und THT-Lötarbeiten, SMD-Nacharbeit mit Heißluft und Mikroskop. KI-gestützte Entwicklung interner Webanwendungen. Weiterführende Hardwaretests an elektronischen Baugruppen. Prüfprotokolle und Testberichte in Microsoft 365. Zuvor als Test Specialist bei MELECS tätig.",
   },
   "Siemens / MELECS EWS GmbH": {
     en: "Soldering and rework of SMD components (0402 to 1206, ICs, electrolytic capacitors). PCB design and manufacturing (EasyEDA Pro, PCBWay). In parallel: vocational matriculation exam (BRP).",
@@ -189,7 +189,7 @@ const shortSkillCategory = {
 
 /** Override skill items for PDF to keep lines short */
 const pdfSkillItems = {
-  "Hardware": ["EasyEDA Pro", "KiCad", "Arduino IDE", "Löten & Nacharbeit", "SMT/THT"],
+  "Hardware": ["EasyEDA Pro", "Altium Designer", "LTspice", "Arduino IDE", "Löten & Nacharbeit", "SMT/THT"],
   "Manufacturing": ["TIA Portal (Siemens)", "FluidSim", "SMT-Prozesse", "Reflow / SPI / AOI"],
   "Fertigung": ["TIA Portal (Siemens)", "FluidSim", "SMT-Prozesse", "Reflow / SPI / AOI"],
 }

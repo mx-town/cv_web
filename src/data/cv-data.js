@@ -1,18 +1,15 @@
 export const cvData = {
   personal: {
     name: "Niklas Martinek",
-    title: {
-      en: "Hardware Developer & Embedded Systems Enthusiast",
-      de: "Hardwareentwickler & Embedded Systems Enthusiast",
-    },
+    title: "Hardware Engineer",
     location: {
       en: "St. Margarethen im Burgenland, Austria",
       de: "St. Margarethen im Burgenland, Österreich",
     },
     avatar: "",
     bio: {
-      en: "Hardware developer with hands-on experience in **automotive electronics manufacturing — from bare PCB to finished product**. I design custom PCBs using EasyEDA Pro, build embedded systems with Arduino and Raspberry Pi, and use modern AI-assisted development workflows to create web-based tools and desktop applications.\n\nCurrently completing my **Matura in Electrical Engineering** and preparing for a degree in **Embedded & Cyber-Physical Systems** at FH Technikum Wien.",
-      de: "Hardwareentwickler mit Praxiserfahrung in der **Automotive-Elektronikfertigung — von der Rohplatine bis zum Endprodukt**. Ich entwerfe eigene Leiterplatten in EasyEDA Pro, baue Embedded-Systeme mit Arduino und Raspberry Pi und nutze KI-gestützte Entwicklungsworkflows für Web-Apps und Desktop-Anwendungen.\n\nDerzeit schließe ich meine **Matura in Elektrotechnik** ab und bereite mich auf das Studium **Embedded & Cyber-Physical Systems** an der FH Technikum Wien vor.",
+      en: "My work as a Hardware Engineer at MELECS includes advanced hardware testing, test reporting, and SMD soldering and rework. I also use AI tools to develop internal web applications.\n\nI study **Embedded & Cyber-Physical Systems** at FH Technikum Wien while completing my vocational matriculation exam (Matura).",
+      de: "Mein Aufgabenbereich als Hardware Engineer bei MELECS umfasst weiterführende Hardwaretests, die Erstellung von Testberichten sowie SMD-Lötarbeiten und Nacharbeit. Daneben entwickle ich interne Webanwendungen mithilfe von KI-Werkzeugen.\n\nAn der FH Technikum Wien studiere ich **Embedded & Cyber-Physical Systems**. Gleichzeitig schließe ich meine Berufsreifeprüfung (Matura) ab.",
     },
     contact: {
       email: "niklasmartinek@gmail.com",
@@ -25,17 +22,14 @@ export const cvData = {
   experience: [
     {
       company: "MELECS Holding",
-      role: {
-        en: "Test Specialist → Hardware Developer (starting May 2026)",
-        de: "Test Specialist → Hardwareentwickler (ab Mai 2026)",
-      },
+      role: "Hardware Engineer",
       period: {
-        en: "March 2026 — Present",
-        de: "März 2026 — Heute",
+        en: "May 2026 — Present",
+        de: "Mai 2026 — Heute",
       },
       description: {
-        en: "Working in automotive electronics manufacturing at a leading supplier.\n\n- Transitioning into **hardware development** starting May 2026 (PCB design, automotive standards)\n- Knowledge of the complete SMT manufacturing process: laser traceability, screen printing, reflow soldering, SPI, AOI, THT assembly through to finished product\n- Personal projects using AI-assisted development: **Raspberry Pi Roulette** with LED matrix, Flask web UI and 3D-printed enclosure; **Fintrackr** finance app with Next.js; **Korg Manager** desktop app with Electron",
-        de: "Automotive-Elektronikfertigung bei einem führenden Zulieferer.\n\n- Ab Mai 2026 Wechsel in die **Hardwareentwicklung** (Leiterplattendesign, Automotive-Normen)\n- Erfahrung mit dem gesamten SMT-Prozess: Laser-Traceability, Pastendruck, Reflowlöten, SPI, AOI, THT-Bestückung bis zum Endprodukt\n- Eigene Projekte mit KI-gestützter Entwicklung: **Raspberry Pi Roulette** mit LED-Matrix, Flask-Weboberfläche und 3D-Druck-Gehäuse; **Fintrackr** Finanz-App mit Next.js; **Korg Manager** Desktop-App mit Electron",
+        en: "- SMD and THT soldering, with hot-air SMD rework under a microscope\n- AI-assisted development of internal web applications\n- Advanced hardware testing of electronic assemblies\n- Test records and reports in Microsoft 365\n\nPreviously a Test Specialist at MELECS.",
+        de: "- SMD- und THT-Lötarbeiten, SMD-Nacharbeit mit Heißluft und Mikroskop\n- KI-gestützte Entwicklung interner Webanwendungen\n- Weiterführende Hardwaretests an elektronischen Baugruppen\n- Prüfprotokolle und Testberichte in Microsoft 365\n\nZuvor als Test Specialist bei MELECS tätig.",
       },
     },
     {
@@ -54,18 +48,26 @@ export const cvData = {
 
   education: [
     {
+      institution: "FH Technikum Wien",
+      degree: "Embedded & Cyber-Physical Systems",
+      period: {
+        en: "September 2026 — Present",
+        de: "September 2026 — Heute",
+      },
+    },
+    {
       institution: "WIFI Niederösterreich",
       degree: {
         en: "Vocational Matriculation Exam (Matura)",
         de: "Berufsreifeprüfung (Matura)",
       },
       period: {
-        en: "2022 — June 2026",
-        de: "2022 — Juni 2026",
+        en: "2022 — Present",
+        de: "2022 — Heute",
       },
       description: {
-        en: "BRP completed in parallel with apprenticeship. Subjects: electrical engineering, German, English, and mathematics. Currently completing final exams.",
-        de: "Lehre mit Matura, begleitend zur Berufsausbildung. Fächer: Elektrotechnik, Deutsch, Englisch und Mathematik. Aktuell im Abschluss.",
+        en: "Started alongside my apprenticeship and currently in progress. Subjects: electrical engineering, German, English, and mathematics.",
+        de: "Begleitend zur Lehre begonnen, derzeit im Abschluss. Fächer: Elektrotechnik, Deutsch, Englisch und Mathematik.",
       },
     },
     {
@@ -163,7 +165,8 @@ description: {
       },
       items: [
         "EasyEDA Pro",
-        "KiCad",
+        "Altium Designer",
+        "LTspice",
         "Arduino IDE",
         { en: "Soldering & Rework", de: "Löten & Nacharbeit" },
         { en: "Circuit Design", de: "Schaltungsentwurf" },
@@ -198,7 +201,7 @@ description: {
         en: "AI & Agentic Development",
         de: "KI & agentische Softwareentwicklung",
       },
-      items: ["Claude Code", "Cursor", "Agentic Workflows", "Prompt Engineering"],
+      items: ["Claude Code", "T3 Code", "Agentic Workflows", "Prompt Engineering"],
     },
   ],
 
