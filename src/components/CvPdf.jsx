@@ -1,5 +1,6 @@
 import { forwardRef, Fragment } from "react"
 import { cvData } from "@/data/cv-data"
+import { uiStrings } from "@/data/ui-strings"
 import { localize } from "@/lib/utils"
 
 /* ── Font families ── */
@@ -201,6 +202,7 @@ function firstSentence(text) {
 export const CvPdf = forwardRef(function CvPdf({ locale }, ref) {
   const { personal, experience, education, projects, skills, languages } = cvData
   const l = (v) => localize(v, locale)
+  const licence = l(personal.drivingLicence)
 
   const labels = {
     en: { experience: "Experience", education: "Education", projects: "Projects", skills: "Skills", languages: "Languages" },
@@ -270,13 +272,23 @@ export const CvPdf = forwardRef(function CvPdf({ locale }, ref) {
         )
       })}
 
-      {/* ── Languages ── */}
-      <h2 style={s.sectionTitle}>{spaceOut(t.languages)}</h2>
-      {languages.map((lang, i) => (
-        <p key={i} style={s.langLine}>
-          {l(lang.language)} — {l(lang.level)}
-        </p>
-      ))}
+      {/* ── Languages and driving licence ── */}
+      <div style={{ display: "flex", gap: "24px" }}>
+        <div style={{ flex: 1 }}>
+          <h2 style={s.sectionTitle}>{spaceOut(t.languages)}</h2>
+          {languages.map((lang, i) => (
+            <p key={i} style={s.langLine}>
+              {l(lang.language)} — {l(lang.level)}
+            </p>
+          ))}
+        </div>
+        {licence && (
+          <div style={{ flex: 1 }}>
+            <h2 style={s.sectionTitle}>{spaceOut((uiStrings[locale] || uiStrings.de).drivingLicence)}</h2>
+            <p style={s.langLine}>{licence}</p>
+          </div>
+        )}
+      </div>
     </div>
   )
 })

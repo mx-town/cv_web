@@ -25,7 +25,7 @@ function AppContent() {
           {settings.showProjects && <Projects projects={projects} />}
           {settings.showEducation && <Education data={education} />}
           {settings.showSkills && <Skills data={skills} />}
-          {languages?.length > 0 && <Languages data={languages} />}
+          <Languages data={languages} drivingLicence={personal.drivingLicence} />
           {github?.username && <GithubRepos githubConfig={github} />}
         </div>
 

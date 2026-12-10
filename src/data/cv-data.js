@@ -6,6 +6,10 @@ export const cvData = {
       en: "Vienna, Austria",
       de: "Wien, Österreich",
     },
+    drivingLicence: {
+      en: "Categories B and A2",
+      de: "Klasse B und A2",
+    },
     avatar: "",
     bio: {
       en: "As a Hardware Engineer, I conduct advanced hardware tests and carry out SMD soldering and rework. I prepare test records and reports in Office 365. I also use AI tools to develop internal web applications.\n\nI study **Embedded & Cyber-Physical Systems** at FH Technikum Wien.",
