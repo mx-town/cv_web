@@ -79,6 +79,18 @@ export const cvData = {
         de: "Fachausbildung mit Schwerpunkt Automotive-Elektronikfertigung.",
       },
     },
+    {
+      institution: "Gymnasium Kurzwiese, Eisenstadt",
+      degree: {
+        en: "Academic Secondary School (AHS) — Natural Sciences",
+        de: "AHS mit naturwissenschaftlichem Schwerpunkt (NAWI-Klasse)",
+      },
+      period: "2018 — 2022",
+      description: {
+        en: "Biology, chemistry, and physics. Focus on mathematics.",
+        de: "Biologie, Chemie und Physik. Schwerpunkt Mathematik.",
+      },
+    },
   ],
 
   projects: [
