@@ -163,8 +163,8 @@ function spaceOut(text) {
 /** Custom shorter descriptions for PDF (no bullet points, no projects mention) */
 const pdfDescriptions = {
   "MELECS Holding": {
-    en: "AI-assisted development of internal web applications. Test records and reports in Office 365. SMD and THT soldering, with hot-air SMD rework under a microscope. Advanced hardware testing of electronic assemblies. Previously a Test Specialist at MELECS.",
-    de: "KI-gestützte Entwicklung interner Webanwendungen. Prüfprotokolle und Testberichte in Office 365. SMD- und THT-Lötarbeiten, SMD-Nacharbeit mit Heißluft und Mikroskop. Weiterführende Hardwaretests an elektronischen Baugruppen. Zuvor als Test Specialist bei MELECS tätig.",
+    en: "SMD and THT soldering, with hot-air SMD rework under a microscope. Advanced hardware testing of electronic assemblies. Test records and reports in Office 365. AI-assisted development of internal web applications. Previously a Test Specialist at MELECS.",
+    de: "SMD- und THT-Lötarbeiten, SMD-Nacharbeit mit Heißluft und Mikroskop. Advanced Hardwaretests an elektronischen Baugruppen. Prüfprotokolle und Testberichte in Office 365. KI-gestützte Entwicklung interner Webanwendungen. Zuvor als Test Specialist bei MELECS tätig.",
   },
   "Siemens / MELECS EWS GmbH": {
     en: "Soldering and rework of SMD components (0402 to 1206, ICs, electrolytic capacitors). PCB design and manufacturing (EasyEDA Pro, PCBWay). In parallel: vocational matriculation exam (BRP).",
@@ -235,6 +235,15 @@ export const CvPdf = forwardRef(function CvPdf({ locale }, ref) {
         )
       })}
 
+      {/* ── Projects ── */}
+      <h2 style={s.sectionTitle}>{spaceOut(t.projects)}</h2>
+      {projects.map((proj, i) => (
+        <div key={i} style={s.projectBlock}>
+          <p style={s.projectName}>{l(proj.name)}</p>
+          <p style={s.projectDesc}>{firstSentence(l(proj.description))}</p>
+        </div>
+      ))}
+
       {/* ── Education ── */}
       <h2 style={s.sectionTitle}>{spaceOut(t.education)}</h2>
       {education.map((edu, i) => (
@@ -244,15 +253,6 @@ export const CvPdf = forwardRef(function CvPdf({ locale }, ref) {
             <span style={s.period}>{l(edu.period)}</span>
           </div>
           <p style={{ ...s.entryRole, fontStyle: "normal" }}>{edu.institution}</p>
-        </div>
-      ))}
-
-      {/* ── Projects ── */}
-      <h2 style={s.sectionTitle}>{spaceOut(t.projects)}</h2>
-      {projects.map((proj, i) => (
-        <div key={i} style={s.projectBlock}>
-          <p style={s.projectName}>{l(proj.name)}</p>
-          <p style={s.projectDesc}>{firstSentence(l(proj.description))}</p>
         </div>
       ))}
 

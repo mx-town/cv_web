@@ -8,8 +8,8 @@ export const cvData = {
     },
     avatar: "",
     bio: {
-      en: "As a Hardware Engineer I use AI tools to develop internal web applications. I prepare test records and reports in Office 365 and carry out advanced hardware testing, SMD soldering, and rework.\n\nI study **Embedded & Cyber-Physical Systems** at FH Technikum Wien.",
-      de: "Als Hardware Engineer entwickle ich interne Webanwendungen mit KI-Unterstützung. Ich erstelle Prüfprotokolle und Testberichte mit Office 365, führe weiterführende Hardwaretests durch und übernehme SMD-Lötarbeiten und Nacharbeit.\n\nAn der FH Technikum Wien studiere ich **Embedded & Cyber-Physical Systems**. ",
+      en: "As a Hardware Engineer, I conduct advanced hardware tests and carry out SMD soldering and rework. I prepare test records and reports in Office 365. I also use AI tools to develop internal web applications.\n\nI study **Embedded & Cyber-Physical Systems** at FH Technikum Wien.",
+      de: "Als Hardware Engineer führe ich Advanced Hardwaretests durch und übernehme SMD-Lötarbeiten und Nacharbeit. Ich erstelle Prüfprotokolle und Testberichte mit Office 365. Daneben entwickle ich interne Webanwendungen mit KI-Unterstützung.\n\nAn der FH Technikum Wien studiere ich **Embedded & Cyber-Physical Systems**.",
     },
     contact: {
       email: "niklasmartinek@gmail.com",
@@ -28,8 +28,8 @@ export const cvData = {
         de: "Mai 2026 — Heute",
       },
       description: {
-        en: "- AI-assisted development of internal web applications\n- Test records and reports in Office 365\n- SMD and THT soldering, with hot-air SMD rework under a microscope\n- Advanced hardware testing of electronic assemblies\n\nPreviously a Test Specialist at MELECS.",
-        de: "- KI-gestützte Entwicklung interner Webanwendungen\n- Prüfprotokolle und Testberichte in Office 365\n- SMD- und THT-Lötarbeiten, SMD-Nacharbeit mit Heißluft und Mikroskop\n- Weiterführende Hardwaretests an elektronischen Baugruppen\n\nZuvor als Test Specialist bei MELECS tätig.",
+        en: "- SMD and THT soldering, with hot-air SMD rework under a microscope\n- Advanced hardware testing of electronic assemblies\n- Test records and reports in Office 365\n- AI-assisted development of internal web applications\n\nPreviously a Test Specialist at MELECS.",
+        de: "- SMD- und THT-Lötarbeiten, SMD-Nacharbeit mit Heißluft und Mikroskop\n- Advanced Hardwaretests an elektronischen Baugruppen\n- Prüfprotokolle und Testberichte in Office 365\n- KI-gestützte Entwicklung interner Webanwendungen\n\nZuvor als Test Specialist bei MELECS tätig.",
       },
     },
     {

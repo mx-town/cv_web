@@ -22,8 +22,8 @@ function AppContent() {
           <Header data={personal} showPdf={settings.enablePdfDownload} />
 
           {settings.showExperience && <Experience data={experience} />}
-          {settings.showEducation && <Education data={education} />}
           {settings.showProjects && <Projects projects={projects} />}
+          {settings.showEducation && <Education data={education} />}
           {settings.showSkills && <Skills data={skills} />}
           {languages?.length > 0 && <Languages data={languages} />}
           {github?.username && <GithubRepos githubConfig={github} />}
