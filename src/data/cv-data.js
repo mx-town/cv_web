@@ -3,13 +3,13 @@ export const cvData = {
     name: "Niklas Martinek",
     title: "Hardware Engineer",
     location: {
-      en: "St. Margarethen im Burgenland, Austria",
-      de: "St. Margarethen im Burgenland, Österreich",
+      en: "Vienna, Austria",
+      de: "Wien, Österreich",
     },
     avatar: "",
     bio: {
-      en: "My work as a Hardware Engineer at MELECS includes advanced hardware testing, test reporting, and SMD soldering and rework. I also use AI tools to develop internal web applications.\n\nI study **Embedded & Cyber-Physical Systems** at FH Technikum Wien while completing my vocational matriculation exam (Matura).",
-      de: "Mein Aufgabenbereich als Hardware Engineer bei MELECS umfasst weiterführende Hardwaretests, die Erstellung von Testberichten sowie SMD-Lötarbeiten und Nacharbeit. Daneben entwickle ich interne Webanwendungen mithilfe von KI-Werkzeugen.\n\nAn der FH Technikum Wien studiere ich **Embedded & Cyber-Physical Systems**. Gleichzeitig schließe ich meine Berufsreifeprüfung (Matura) ab.",
+      en: "As a Hardware Engineer I use AI tools to develop internal web applications. I prepare test records and reports in Office 365 and carry out advanced hardware testing, SMD soldering, and rework.\n\nI study **Embedded & Cyber-Physical Systems** at FH Technikum Wien.",
+      de: "Als Hardware Engineer entwickle ich interne Webanwendungen mit KI-Unterstützung. Ich erstelle Prüfprotokolle und Testberichte mit Office 365, führe weiterführende Hardwaretests durch und übernehme SMD-Lötarbeiten und Nacharbeit.\n\nAn der FH Technikum Wien studiere ich **Embedded & Cyber-Physical Systems**. ",
     },
     contact: {
       email: "niklasmartinek@gmail.com",
@@ -28,8 +28,8 @@ export const cvData = {
         de: "Mai 2026 — Heute",
       },
       description: {
-        en: "- SMD and THT soldering, with hot-air SMD rework under a microscope\n- AI-assisted development of internal web applications\n- Advanced hardware testing of electronic assemblies\n- Test records and reports in Microsoft 365\n\nPreviously a Test Specialist at MELECS.",
-        de: "- SMD- und THT-Lötarbeiten, SMD-Nacharbeit mit Heißluft und Mikroskop\n- KI-gestützte Entwicklung interner Webanwendungen\n- Weiterführende Hardwaretests an elektronischen Baugruppen\n- Prüfprotokolle und Testberichte in Microsoft 365\n\nZuvor als Test Specialist bei MELECS tätig.",
+        en: "- AI-assisted development of internal web applications\n- Test records and reports in Office 365\n- SMD and THT soldering, with hot-air SMD rework under a microscope\n- Advanced hardware testing of electronic assemblies\n\nPreviously a Test Specialist at MELECS.",
+        de: "- KI-gestützte Entwicklung interner Webanwendungen\n- Prüfprotokolle und Testberichte in Office 365\n- SMD- und THT-Lötarbeiten, SMD-Nacharbeit mit Heißluft und Mikroskop\n- Weiterführende Hardwaretests an elektronischen Baugruppen\n\nZuvor als Test Specialist bei MELECS tätig.",
       },
     },
     {
@@ -61,13 +61,10 @@ export const cvData = {
         en: "Vocational Matriculation Exam (Matura)",
         de: "Berufsreifeprüfung (Matura)",
       },
-      period: {
-        en: "2022 — Present",
-        de: "2022 — Heute",
-      },
+      period: "2022 — 2026",
       description: {
-        en: "Started alongside my apprenticeship and currently in progress. Subjects: electrical engineering, German, English, and mathematics.",
-        de: "Begleitend zur Lehre begonnen, derzeit im Abschluss. Fächer: Elektrotechnik, Deutsch, Englisch und Mathematik.",
+        en: "Subjects: electrical engineering, German, English, and mathematics.",
+        de: "Fächer: Elektrotechnik, Deutsch, Englisch und Mathematik.",
       },
     },
     {
@@ -86,6 +83,28 @@ export const cvData = {
 
   projects: [
     {
+      name: "Trainings-PCB (SMT + THT)",
+      image: "/images/PCB.png",
+      period: "2025",
+  description: {
+  en: "Training board for soldering & rework exercises:\n- Designed in **EasyEDA Pro**, manufactured by PCBWay\n- SMD (0402–1206), ICs, THT components\n- Two variants: with and withoout mass area",
+  de: "Übungsplatine für Löt- und Nacharbeit:\n- Entworfen in **EasyEDA Pro**, gefertigt bei PCBWay\n- SMD (0402–1206), ICs, THT-Komponenten\n- Zwei Varianten: mit und ohne Massefläche ",
+},
+      tech: ["EasyEDA Pro", "PCBWay", "SMT", "THT"],
+      github: "",
+    },
+     {
+      name: "Fintrackr",
+      image: "/images/FinTrackr.png",
+      period: "2026",
+   description: {
+  en: "Personal finance tracker:\n- Next.js with local SQLite via Drizzle ORM\n- Fully offline, no cloud dependencies",
+  de: "Persönliche Finanzverwaltung:\n- Next.js mit lokaler SQLite über Drizzle ORM\n- Komplett offline, keine Cloud-Anbindung",
+},
+      tech: ["Next.js", "TypeScript", "Drizzle ORM", "SQLite"],
+      github: "https://github.com/mx-town/Fintrackr",
+    },
+     {
       name: "Korg Manager",
       image: "/images/Korg-manager.png",
       period: "2025 — Present",
@@ -96,16 +115,16 @@ export const cvData = {
       tech: ["Electron", "JavaScript", "Web Audio API", "Vitest"],
       github: "https://github.com/mx-town/Korg_Manager",
     },
-    {
-      name: "Trainings-PCB (SMT + THT)",
-      image: "/images/PCB.png",
-      period: "2025",
-  description: {
-  en: "Training board for soldering & rework exercises:\n- Designed in **EasyEDA Pro**, manufactured by PCBWay\n- SMD (0402–1206), ICs, THT components\n- Two variants: with and withoout mass area",
-  de: "Übungsplatine für Löt- und Nacharbeit:\n- Entworfen in **EasyEDA Pro**, gefertigt bei PCBWay\n- SMD (0402–1206), ICs, THT-Komponenten\n- Zwei Varianten: mit und ohne Massefläche ",
+     {
+      name: "LAP Quiz & LAP Lexikon",
+      image: "/images/lap-quiz.png",
+      period: "2026",
+description: {
+  en: "Two web apps for apprenticeship exam prep:\n- Quiz: exam simulation, chapter training, blitz round\n- Lexicon: 10 electrical engineering categories",
+  de: "Zwei Web-Apps zur LAP-Vorbereitung:\n- Quiz: Prüfungssimulation, Kapiteltraining, Blitzrunde\n- Nachschlagewerk: 10 Fachkategorien",
 },
-      tech: ["EasyEDA Pro", "PCBWay", "SMT", "THT"],
-      github: "",
+      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+      github: "https://github.com/mx-town/lap-quiz",
     },
     {
       name: {
@@ -132,28 +151,6 @@ export const cvData = {
 
       tech: ["Raspberry Pi", "Python", "Flask", "pigpio", "3D Printing"],
       github: "https://github.com/mx-town/rpi-roulette",
-    },
-    {
-      name: "LAP Quiz & LAP Lexikon",
-      image: "/images/lap-quiz.png",
-      period: "2026",
-description: {
-  en: "Two web apps for apprenticeship exam prep:\n- Quiz: exam simulation, chapter training, blitz round\n- Lexicon: 10 electrical engineering categories",
-  de: "Zwei Web-Apps zur LAP-Vorbereitung:\n- Quiz: Prüfungssimulation, Kapiteltraining, Blitzrunde\n- Nachschlagewerk: 10 Fachkategorien",
-},
-      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
-      github: "https://github.com/mx-town/lap-quiz",
-    },
-    {
-      name: "Fintrackr",
-      image: "/images/FinTrackr.png",
-      period: "2026",
-   description: {
-  en: "Personal finance tracker:\n- Next.js with local SQLite via Drizzle ORM\n- Fully offline, no cloud dependencies",
-  de: "Persönliche Finanzverwaltung:\n- Next.js mit lokaler SQLite über Drizzle ORM\n- Komplett offline, keine Cloud-Anbindung",
-},
-      tech: ["Next.js", "TypeScript", "Drizzle ORM", "SQLite"],
-      github: "https://github.com/mx-town/Fintrackr",
     },
   ],
 

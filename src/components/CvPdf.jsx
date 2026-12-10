@@ -163,8 +163,8 @@ function spaceOut(text) {
 /** Custom shorter descriptions for PDF (no bullet points, no projects mention) */
 const pdfDescriptions = {
   "MELECS Holding": {
-    en: "SMD and THT soldering, with hot-air SMD rework under a microscope. AI-assisted development of internal web applications. Advanced hardware testing of electronic assemblies. Test records and reports in Microsoft 365. Previously a Test Specialist at MELECS.",
-    de: "SMD- und THT-Lötarbeiten, SMD-Nacharbeit mit Heißluft und Mikroskop. KI-gestützte Entwicklung interner Webanwendungen. Weiterführende Hardwaretests an elektronischen Baugruppen. Prüfprotokolle und Testberichte in Microsoft 365. Zuvor als Test Specialist bei MELECS tätig.",
+    en: "AI-assisted development of internal web applications. Test records and reports in Office 365. SMD and THT soldering, with hot-air SMD rework under a microscope. Advanced hardware testing of electronic assemblies. Previously a Test Specialist at MELECS.",
+    de: "KI-gestützte Entwicklung interner Webanwendungen. Prüfprotokolle und Testberichte in Office 365. SMD- und THT-Lötarbeiten, SMD-Nacharbeit mit Heißluft und Mikroskop. Weiterführende Hardwaretests an elektronischen Baugruppen. Zuvor als Test Specialist bei MELECS tätig.",
   },
   "Siemens / MELECS EWS GmbH": {
     en: "Soldering and rework of SMD components (0402 to 1206, ICs, electrolytic capacitors). PCB design and manufacturing (EasyEDA Pro, PCBWay). In parallel: vocational matriculation exam (BRP).",
